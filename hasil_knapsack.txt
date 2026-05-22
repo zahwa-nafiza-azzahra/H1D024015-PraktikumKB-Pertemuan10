@@ -1,0 +1,8 @@
+SOLUSI 0/1 KNAPSACK PROBLEM
+================================================================================
+
+BARANG TERPILIH:
+Barang2, Barang4, Barang5
+
+Total Keuntungan: 125
+Total Ukuran: 14/15
